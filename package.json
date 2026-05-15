@@ -1,0 +1,16 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TaskFlow - Where work flows. Single-service full-stack task manager.",
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "cd server && npm install && cd ../client && npm install && npm run build",
+    "postinstall": "echo 'Root install complete'",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
